@@ -1,4 +1,6 @@
-# Lesson 0: Git basics
+# Git basics
+
+One running file for everything Git. New Git tips get added here as they come up.
 
 The everyday loop for saving work to GitHub:
 

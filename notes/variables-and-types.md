@@ -1,4 +1,6 @@
-# Lesson 1: print, variables and types
+# Variables, types and print()
+
+First covered: week 1. New tips on this topic get added here.
 
 ## Variables
 
@@ -68,5 +70,5 @@ Replica: False
 
 ## Exercise
 
-`week-01/server_info.py`: variables for a pretend server (hostname, IP, CPU cores, RAM, in production),
+Week 1: `week-01/server_info.py`: variables for a pretend server (hostname, IP, CPU cores, RAM, in production),
 print each with a label, then print the type of each.
