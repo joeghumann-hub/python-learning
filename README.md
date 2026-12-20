@@ -34,3 +34,4 @@ I'm learning Python for:
 ## Notes to self
 
 <!-- Things I got stuck on, and how I got unstuck. -->
+- 2026-12-20: Set up Python 3.14 on Ubuntu.
