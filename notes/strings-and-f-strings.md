@@ -86,3 +86,9 @@ Output:
 ## Exercise
 
 Week 1: `week-01/server_summary.py`.
+
+## Counting characters: use len(), not .count("")
+
+`.count("x")` counts how many times `"x"` appears in a string. An empty string `""` "appears" at every gap,
+before each character and once at the end, so `"joe01-web".count("")` gives 10, not 9.
+Off by one, and easy to miss. To count characters, use `len("joe01-web")`, which gives 9.
