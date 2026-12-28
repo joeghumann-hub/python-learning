@@ -221,3 +221,33 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Secrets and keys
+.env.*
+*.env
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials*.json
+kubeconfig
+*.kubeconfig
+vault_pass*
+.vault_pass*
+
+# Local settings, editors and OS
+.claude/settings.local.json
+CLAUDE.local.md
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Python
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
