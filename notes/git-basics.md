@@ -6,7 +6,7 @@ The everyday loop for saving work to GitHub:
 
 ```bash
 git status                      # what changed?
-git add week-01/my_file.py      # stage a file (needed for new AND changed files)
+git add 01-basics/my_file.py    # stage a file (needed for new AND changed files)
 git commit -m "Add my_file"     # save a snapshot with a message
 git push                        # send commits to GitHub
 ```

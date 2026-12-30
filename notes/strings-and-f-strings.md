@@ -1,6 +1,6 @@
 # Strings and f-strings
 
-First covered: week 1. New tips on this topic get added here.
+Topic: `01-basics`. New tips on this topic get added here.
 
 ## f-strings: put variables inside text
 
@@ -85,7 +85,7 @@ Output:
 
 ## Exercise
 
-Week 1: `week-01/server_summary.py`.
+`01-basics/server_summary.py`.
 
 ## Counting characters: use len(), not .count("")
 
