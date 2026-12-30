@@ -13,23 +13,23 @@ I'm learning Python for:
 
 ## How this repo works
 
-- One folder per week: `week-01/`, `week-02/`, and so on.
+- One folder per topic: `01-basics/`, `02-collections-and-loops/`, and so on. The numbers are the learning order, not a schedule.
 - Each exercise is its own `.py` file, named after what it does (e.g. `disk_usage_report.py`).
 - Bigger multi-file builds go in `projects/`.
 - Commit after every exercise, with a message that says what I learned.
 
 ## Progress
 
-| Week | Topic | Done |
-|------|-------|------|
-| 01 | Setup, variables, strings, input/output | ☐ |
-| 02 | Lists, dicts, loops | ☐ |
-| 03 | Functions and modules | ☐ |
-| 04 | Files and the `os` / `pathlib` modules | ☐ |
-| 05 | Errors, exceptions, logging | ☐ |
-| 06 | Running shell commands with `subprocess` | ☐ |
-| 07 | JSON, YAML and APIs with `requests` | ☐ |
-| 08 | First automation project | ☐ |
+| Topic | Covers | Done |
+|-------|--------|------|
+| `01-basics` | Setup, variables, strings, input/output | ☐ |
+| `02-collections-and-loops` | Lists, dicts, loops | ☐ |
+| `03-functions-and-modules` | Functions and modules | ☐ |
+| `04-files-and-paths` | Files and the `os` / `pathlib` modules | ☐ |
+| `05-errors-and-logging` | Errors, exceptions, logging | ☐ |
+| `06-shell-commands` | Running shell commands with `subprocess` | ☐ |
+| `07-json-yaml-apis` | JSON, YAML and APIs with `requests` | ☐ |
+| `projects` | First automation project | ☐ |
 
 ## Notes to self
 

@@ -1,6 +1,6 @@
 # input() and type conversion
 
-First covered: week 1. New tips on this topic get added here.
+Topic: `01-basics`. New tips on this topic get added here.
 
 ## input(): ask the user for a value
 
@@ -82,9 +82,9 @@ In use: 41.7%
 
 - `input()` always returns a `str`. Convert before doing maths.
 - `int("7.5")` is an error (`ValueError`). Use `float()` for anything that might have a decimal.
-- `int("abc")` is also a `ValueError`. Week 5 covers handling bad input gracefully.
+- `int("abc")` is also a `ValueError`. Topic `05-errors-and-logging` covers handling bad input gracefully.
 - `/` always gives a float, even `10 / 2` gives `5.0`.
 
 ## Exercise
 
-Week 1: `week-01/disk_check.py`.
+`01-basics/disk_check.py`.
