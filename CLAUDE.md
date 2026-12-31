@@ -33,6 +33,16 @@ Follow the existing files in `notes/`:
 - Each note ends with a `## Worked example`, a `## Gotchas` list and a `## Exercise`.
 - Add a new tip on an existing topic as a new `##` section in that topic's file.
 
+## Lesson notes in exercise files
+
+Every exercise `.py` file starts with a docstring (text in triple quotes) holding short lesson notes. Follow the files in `01-basics/`:
+
+- Header lines: `Lesson:`, `Topic:` and `Notes:` (the matching file in `notes/`).
+- Then these sections, in this order: `What this file practises`, `Key ideas`, `Why it matters`, `Watch out for`, `Check yourself` (one question, without its answer).
+- Keep it to about 30 lines. The full explanation stays in `notes/`.
+- For a new exercise, Claude may create the file with the docstring and a `# TODO` for Joe's code. Don't put the solution in the notes.
+- Adding or updating the docstring is fine without asking. Joe's code below it stays as he wrote it.
+
 ## README upkeep
 
 Keep the README up to date as work happens:
