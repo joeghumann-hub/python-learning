@@ -1,6 +1,6 @@
 # python-learning
 
-Joe is learning Python from zero, aiming at DevOps and platform engineering: automation, IaC, scripting, APIs and databases. The plan is a list of topics in learning order, in the README's Progress table. There is no schedule: Joe fits it around other work, so pick up where he left off.
+Joe is learning Python from zero, aiming at DevOps, platform, cloud and AI engineering: automation, IaC, scripting, APIs, databases, and building with existing AI models. Machine learning (training models) is out of scope. The plan is a list of topics in learning order, in the README's Progress table. There is no schedule: Joe fits it around other work, so pick up where he left off.
 
 ## Practice and revision
 
