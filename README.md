@@ -8,7 +8,8 @@ I'm learning Python for:
 
 - Infrastructure as Code (IaC)
 - Automation and scripting
-- DevOps and platform engineering
+- DevOps, platform and cloud engineering
+- AI engineering: building with existing AI models, not training them
 - Working with databases
 
 ## How this repo works
@@ -30,6 +31,7 @@ I'm learning Python for:
 | `06-shell-commands` | Running shell commands with `subprocess` | ☐ |
 | `07-json-yaml-apis` | JSON, YAML and APIs with `requests` | ☐ |
 | `projects` | First automation project | ☐ |
+| `08-ai-engineering` | Calling AI models from Python, prompts, structured output, tools and agents, keeping API keys safe | ☐ |
 
 ## Notes to self
 
